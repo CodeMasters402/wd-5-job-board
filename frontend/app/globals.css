@@ -1,0 +1,9 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b1220;color:#e8eefc}
+main{max-width:1180px;margin:0 auto;padding:36px 24px 60px}h1{font-size:44px;margin:6px 0}.sub{color:#9fb0d0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}.stat{background:#131e33;border:1px solid #24365c;border-radius:14px;padding:18px}.stat b{font-size:30px;display:block}.stat span{color:#9fb0d0}
+.controls{display:flex;gap:12px;margin:18px 0}input,select{background:#131e33;border:1px solid #2b4066;color:#fff;border-radius:10px;padding:12px 14px;font-size:15px}input{flex:1}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:#131e33;border:1px solid #24365c;border-radius:16px;padding:20px}.card h3{margin:0 0 4px;font-size:21px}
+.meta{color:#9fb0d0;font-size:14px}.salary{color:#34d399;font-weight:700}.chip{display:inline-block;background:#1d2c4d;border-radius:999px;padding:3px 10px;margin:8px 6px 0 0;font-size:13px}
+button{background:#f5b82e;border:0;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer;margin-top:16px}
+.pipe{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.stage{background:#131e33;border:1px solid #24365c;border-radius:12px;padding:14px 18px;text-transform:capitalize}.stage b{color:#f5b82e}
+@media(max-width:760px){.grid,.stats{grid-template-columns:1fr}}
